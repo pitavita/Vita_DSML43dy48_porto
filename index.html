@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vita Rahmatiah Syakirah — Aspiring Data | AI | Machine Learning</title>
+  <meta name="description" content="Portfolio of Vita Rahmatiah Syakirah, an Information Systems graduate passionate about Data Science, Data Analytics, Machine Learning, and Deep Learning." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <main>
+    <!-- ============================================
+         1. HERO SECTION (Editorial Portfolio Masthead)
+         ============================================ -->
+    <section id="home" class="hero">
+      <div class="hero-bg-art" id="heroBgArt" aria-hidden="true">
+        <img src="assets/butterfly-burst.jpg" alt="" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <canvas id="hero-particles" aria-hidden="true"></canvas>
+
+      <!-- Delicate 4-point sparkle accents -->
+      <div class="sparkle-layer" aria-hidden="true">
+        <svg class="sparkle-star s1" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+        <svg class="sparkle-star s2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+        <svg class="sparkle-star s3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+        <svg class="sparkle-star s4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5L12 0Z"/></svg>
+      </div>
+
+      <!-- Subtle Editorial Corner Micro-Captions -->
+      <div class="hero-editorial-corner hero-editorial-tl" aria-hidden="true">
+        Data Science &middot; Analytics<br />Machine Learning &middot; Deep Learning
+      </div>
+      <div class="hero-editorial-corner hero-editorial-br" aria-hidden="true">
+        Curated Edition &copy; 2026<br />Pekanbaru, Riau &middot; Indonesia
+      </div>
+
+      <div class="container">
+        <div class="hero-content" id="heroMaskRoot">
+          <div class="mask-line">
+            <span class="mask-inner mask-delay-1">
+              <span class="hero-badge" style="margin-bottom:18px;">
+                <span class="hero-badge-dot" aria-hidden="true"></span>
+                Personal Portfolio &middot; 2026
+              </span>
+            </span>
+          </div>
+
+          <!-- Editorial Serif + Flowing Chrome Script Portfolio Title -->
+          <div class="hero-masthead" aria-label="Personal Portfolio">
+            <span class="mask-line" style="display:inline-block;">
+              <span class="mask-inner mask-delay-1 masthead-kicker">Data | AI | Machine Learning</span>
+            </span>
+            <span class="mask-wipe mask-delay-2 script-chrome">Portfolio</span>
+          </div>
+
+          <h1 class="hero-title" style="font-size:clamp(2.05rem, 3.8vw, 3.05rem);margin-bottom:12px;">
+            <span class="mask-line">
+              <span class="mask-inner mask-delay-2">
+                Hi, I'm <span class="accent">Vita Rahmatiah Syakirah.</span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-subheadline">
+            <span class="mask-line">
+              <span class="mask-inner mask-delay-3 serif-inline" style="font-size:clamp(1.3rem, 2.4vw, 1.72rem);font-style:italic;">
+                Aspiring Data | AI | Machine Learning
+              </span>
+            </span>
+          </p>
+
+          <p class="hero-description">
+            <span class="mask-line">
+              <span class="mask-inner mask-delay-4">
+                An Information Systems graduate with an interest in Data Science, Data Analytics, and Machine Learning. Passionate about exploring data, developing predictive models, and building technology-driven solutions to transform complex data into meaningful insights.
+              </span>
+            </span>
+          </p>
+
+          <div class="hero-cta-group mask-line">
+            <span class="mask-inner mask-delay-5" style="display:flex;flex-wrap:wrap;gap:14px;">
+              <a href="#projects" class="btn btn-primary ripple-effect">
+                <i data-lucide="sparkles" aria-hidden="true" style="width:17px;height:17px;"></i>
+                Explore My Project
+              </a>
+              <a href="https://docs.google.com/document/d/1XcQtNEtQIRoE7FWfr_XtkL_fYWiAU-h-/edit?usp=sharing&ouid=114656614809203021150&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="btn btn-secondary ripple-effect">
+                <i data-lucide="download" aria-hidden="true" style="width:17px;height:17px;"></i>
+                Download CV
+              </a>
+            </span>
+          </div>
+
+          <div class="hero-socials hero-stagger delay-5" aria-label="Social links">
+            <a href="https://linkedin.com/in/vita42a03" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+              <i data-lucide="linkedin" aria-hidden="true" style="width:16px;height:16px;"></i>
+              LinkedIn
+            </a>
+            <a href="https://github.com/pitavita" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+              <i data-lucide="github" aria-hidden="true" style="width:16px;height:16px;"></i>
+              GitHub
+            </a>
+            <a href="mailto:vita.tia2121@gmail.com" class="social-pill" aria-label="Email Vita">
+              <i data-lucide="mail" aria-hidden="true" style="width:16px;height:16px;"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Me">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+      <div class="hero-bottom-rule" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============================================
+         2. ABOUT ME (Directly below Home)
+         ============================================ -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual-wrap reveal">
+            <div class="about-portrait-stage" id="aboutFlowerArt">
+              <img class="about-flower-bg" src="assets/flowers-glow.jpg" alt="" aria-hidden="true" />
+              <img class="about-portrait-img" src="assets/vita-portrait.png" alt="Foto pribadi Vita Rahmatiah Syakirah" />
+            </div>
+            <div class="about-floating-tag">
+              <strong>Vita Rahmatiah Syakirah</strong>
+              <span>Information Systems &middot; Pekanbaru</span>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <div class="section-header" style="margin-bottom: 20px;">
+              <span class="mask-line">
+                <span class="mask-inner mask-delay-1">
+                  <span class="section-eyebrow">
+                    <i data-lucide="user" aria-hidden="true" style="width:14px;height:14px;"></i>
+                    About Me
+                  </span>
+                </span>
+              </span>
+              <h2 class="section-title" style="line-height:1.15;">
+                <span class="mask-line">
+                  <span class="mask-inner mask-delay-2">Turning Data Into</span>
+                </span>
+                <span class="mask-line">
+                  <span class="mask-inner mask-delay-3">
+                    <span class="script-chrome sm">Meaningful</span> <span class="serif-inline" style="font-style:italic;font-weight:500;">Solutions</span>
+                  </span>
+                </span>
+              </h2>
+            </div>
+
+            <blockquote class="about-quote mask-wipe mask-delay-2">
+              &ldquo;Exploring patterns, building predictive models, and transforming raw complexity into clear insight.&rdquo;
+            </blockquote>
+
+            <p class="mask-line"><span class="mask-inner mask-delay-2">
+              I am an Information Systems graduate from Universitas Hang Tuah Pekanbaru with an interest in Data Science, Data Analytics, and Machine Learning.
+            </span></p>
+            <p class="mask-line"><span class="mask-inner mask-delay-3">
+              My learning journey has involved data preparation, exploratory data analysis, predictive modeling, and the development of machine learning applications.
+            </span></p>
+            <p class="mask-line"><span class="mask-inner mask-delay-4">
+              Beyond technical skills, I have experience in research, technical writing, project documentation, and teamwork through two nationally funded Student Creativity Program (PKM) projects.
+            </span></p>
+            <p class="mask-line"><span class="mask-inner mask-delay-5">
+              I am continuously developing my technical and analytical abilities to build practical, data-driven solutions.
+            </span></p>
+
+            <div class="about-stats mask-line">
+              <div class="mask-inner mask-delay-5" style="display:flex;flex-wrap:wrap;gap:32px;width:100%;">
+                <div>
+                  <div class="stat-value">75</div>
+                  <div class="stat-label">Butterfly Species Classified</div>
+                </div>
+                <div>
+                  <div class="stat-value">93%</div>
+                  <div class="stat-label">KNN Thesis Accuracy</div>
+                </div>
+                <div>
+                  <div class="stat-value">2&times;</div>
+                  <div class="stat-label">National PKM Funding</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         3. FEATURED PROJECT
+         ============================================ -->
+    <section id="projects" class="featured-section section-padding">
+      <div class="featured-ambient-flower" aria-hidden="true">
+        <img src="assets/flowers-glow.jpg" alt="" />
+      </div>
+
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="cpu" aria-hidden="true" style="width:14px;height:14px;"></i>
+            Featured Project
+          </span>
+          <h2 class="section-title">Deep Learning in Action</h2>
+          <p class="section-subtitle">
+            An interactive computer vision web application built with Convolutional Neural Networks and deployed on Streamlit.
+          </p>
+        </div>
+
+        <div class="featured-shell reveal">
+          <div class="project-top-grid">
+            <div>
+              <div class="project-category">
+                <span>Deep Learning</span>
+                <span class="sep">|</span>
+                <span>Computer Vision</span>
+                <span class="sep">|</span>
+                <span>Image Classification</span>
+              </div>
+              <h3 class="project-title">Butterfly Image Classification</h3>
+              <p class="project-overview">
+                An interactive image classification application developed using Convolutional Neural Network (CNN) to recognize and classify butterfly species based on uploaded images.
+              </p>
+              <p class="project-overview">
+                The application is designed to classify images into <strong>75 butterfly species</strong>, allowing users to explore the capabilities of deep learning in image recognition.
+              </p>
+
+              <div class="project-links">
+                <a href="https://butterfly-image-classification-xkn9xfmwezzxi2crvpfnid.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary ripple-effect">
+                  <i data-lucide="external-link" aria-hidden="true" style="width:16px;height:16px;"></i>
+                  Live Demo &ndash; Streamlit
+                </a>
+                <a href="https://github.com/pitavita/Butterfly-Image-Classification" target="_blank" rel="noopener noreferrer" class="btn btn-secondary ripple-effect">
+                  <i data-lucide="github" aria-hidden="true" style="width:16px;height:16px;"></i>
+                  Source Code &ndash; GitHub
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Streamlit Preview Mockup featuring user's glowing butterfly -->
+            <div class="preview-frame" aria-label="Preview of Butterfly Image Classification Streamlit app">
+              <div class="preview-zoom">
+                <div class="mockup-topbar">
+                  <div class="mockup-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-url" id="mockupUrlLabel">butterfly-image-classification.streamlit.app</div>
+                </div>
+                <div class="mockup-stage">
+                  <div class="mockup-butterfly-box">
+                    <img src="assets/butterfly-glow.jpg" alt="Glowing white-blue butterfly visual for image classification preview" />
+                  </div>
+                  <div class="mockup-info">
+                    <span class="mockup-label">Interactive Streamlit App</span>
+                    <div class="mockup-species">75 Butterfly Species</div>
+                    <p class="mockup-sub">
+                      Upload an image or pick a sample to run real-time CNN classification and explore species predictions.
+                    </p>
+                    <div class="mockup-bar-track" aria-hidden="true">
+                      <div class="mockup-bar-fill"></div>
+                    </div>
+                    <div class="mockup-meta">
+                      <span>CNN Feature Pipeline</span>
+                      <span>Ready to Demo</span>
+                    </div>
+                    <div class="mockup-chips">
+                      <span class="mockup-chip">TensorFlow</span>
+                      <span class="mockup-chip">Keras</span>
+                      <span class="mockup-chip">Streamlit</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technologies & Features -->
+          <div class="project-subgrid">
+            <div class="glass-card">
+              <h4 class="glass-card-title">
+                <i data-lucide="layers" aria-hidden="true"></i>
+                Technologies Used
+              </h4>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">TensorFlow / Keras</span>
+                <span class="tech-tag">CNN (Convolutional Neural Network)</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">NumPy</span>
+                <span class="tech-tag">Pillow</span>
+              </div>
+            </div>
+
+            <div class="glass-card">
+              <h4 class="glass-card-title">
+                <i data-lucide="check-square" aria-hidden="true"></i>
+                Application Features
+              </h4>
+              <ul class="feature-list">
+                <li class="feature-item">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>Upload butterfly images.</span>
+                </li>
+                <li class="feature-item">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>Select sample images.</span>
+                </li>
+                <li class="feature-item">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>Perform image classification.</span>
+                </li>
+                <li class="feature-item">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>Display predicted butterfly species.</span>
+                </li>
+                <li class="feature-item">
+                  <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                  <span>Display prediction confidence, if supported by the application.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Luminous Static CNN Neural Network Diagram -->
+          <div class="cnn-panel">
+            <div class="cnn-header">
+              <h4 class="cnn-title">
+                <i data-lucide="network" aria-hidden="true" style="width:18px;height:18px;color:var(--lavender);"></i>
+                CNN Architecture Flow
+              </h4>
+              <span class="cnn-caption">Input Image &rarr; Convolution &rarr; Pooling &rarr; Feature Extraction &rarr; Classification &rarr; Prediction Output</span>
+            </div>
+            <div class="cnn-svg-wrap">
+              <svg class="cnn-svg" viewBox="0 0 920 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CNN Architecture Diagram showing Input Image, Convolution, Pooling, Feature Extraction, Classification, and Prediction Output">
+                <defs>
+                  <pattern id="halftoneDark" width="10" height="10" patternUnits="userSpaceOnUse">
+                    <circle cx="2.5" cy="2.5" r="1" fill="#DCEBFA" opacity="0.1" />
+                  </pattern>
+                  <linearGradient id="cnnLine" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#9BB8F0" />
+                    <stop offset="100%" stop-color="#D6CCF5" />
+                  </linearGradient>
+                </defs>
+
+                <rect x="0" y="0" width="920" height="176" rx="14" fill="url(#halftoneDark)" />
+
+                <!-- 1. Input Image -->
+                <g>
+                  <rect x="16" y="28" width="112" height="92" rx="14" fill="rgba(220,235,250,0.06)" stroke="rgba(220,235,250,0.32)" stroke-width="1.2" />
+                  <rect x="34" y="42" width="76" height="64" rx="8" fill="rgba(100,120,185,0.22)" />
+                  <rect x="44" y="52" width="16" height="16" rx="3" fill="#9BB8F0" opacity="0.7" />
+                  <rect x="64" y="52" width="16" height="16" rx="3" fill="#D6CCF5" opacity="0.75" />
+                  <rect x="84" y="52" width="16" height="16" rx="3" fill="#6478B9" opacity="0.65" />
+                  <rect x="44" y="72" width="16" height="16" rx="3" fill="#B9A9DF" opacity="0.8" />
+                  <rect x="64" y="72" width="16" height="16" rx="3" fill="#DCEBFA" opacity="0.9" />
+                  <rect x="84" y="72" width="16" height="16" rx="3" fill="#9BB8F0" opacity="0.55" />
+                  <text x="72" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Input Image</text>
+                  <text x="72" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">RGB Matrix</text>
+                </g>
+
+                <path d="M134 74 H160 M154 68 L161 74 L154 80" stroke="url(#cnnLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 2. Convolution -->
+                <g>
+                  <rect x="168" y="28" width="118" height="92" rx="14" fill="rgba(220,235,250,0.06)" stroke="rgba(185,169,223,0.34)" stroke-width="1.2" />
+                  <rect x="192" y="44" width="50" height="50" rx="7" fill="rgba(155,184,240,0.18)" stroke="#9BB8F0" stroke-width="1" />
+                  <rect x="202" y="50" width="50" height="50" rx="7" fill="rgba(185,169,223,0.22)" stroke="#B9A9DF" stroke-width="1" />
+                  <rect x="212" y="56" width="50" height="50" rx="7" fill="rgba(14,20,38,0.85)" stroke="#DCEBFA" stroke-width="1" />
+                  <rect x="220" y="64" width="15" height="15" rx="3" fill="#9BB8F0" opacity="0.85" />
+                  <rect x="239" y="64" width="15" height="15" rx="3" fill="#D6CCF5" opacity="0.9" />
+                  <rect x="220" y="83" width="15" height="15" rx="3" fill="rgba(220,235,250,0.25)" />
+                  <rect x="239" y="83" width="15" height="15" rx="3" fill="#6478B9" opacity="0.8" />
+                  <text x="227" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Convolution</text>
+                  <text x="227" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">Filter &amp; ReLU</text>
+                </g>
+
+                <path d="M292 74 H318 M312 68 L319 74 L312 80" stroke="url(#cnnLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 3. Pooling -->
+                <g>
+                  <rect x="326" y="28" width="112" height="92" rx="14" fill="rgba(220,235,250,0.06)" stroke="rgba(220,235,250,0.32)" stroke-width="1.2" />
+                  <rect x="350" y="48" width="64" height="52" rx="8" fill="rgba(14,20,38,0.75)" stroke="rgba(220,235,250,0.24)" stroke-width="1" />
+                  <rect x="358" y="56" width="21" height="16" rx="3" fill="#9BB8F0" opacity="0.85" />
+                  <rect x="385" y="56" width="21" height="16" rx="3" fill="rgba(220,235,250,0.18)" />
+                  <rect x="358" y="76" width="21" height="16" rx="3" fill="rgba(220,235,250,0.18)" />
+                  <rect x="385" y="76" width="21" height="16" rx="3" fill="#D6CCF5" opacity="0.9" />
+                  <text x="382" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Pooling</text>
+                  <text x="382" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">Downsampling</text>
+                </g>
+
+                <path d="M444 74 H470 M464 68 L471 74 L464 80" stroke="url(#cnnLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 4. Feature Extraction -->
+                <g>
+                  <rect x="478" y="28" width="126" height="92" rx="14" fill="rgba(220,235,250,0.06)" stroke="rgba(185,169,223,0.34)" stroke-width="1.2" />
+                  <rect x="500" y="48" width="82" height="10" rx="5" fill="#9BB8F0" opacity="0.85" />
+                  <rect x="500" y="64" width="66" height="10" rx="5" fill="#D6CCF5" opacity="0.85" />
+                  <rect x="500" y="80" width="76" height="10" rx="5" fill="#6478B9" opacity="0.85" />
+                  <rect x="500" y="96" width="54" height="10" rx="5" fill="#DCEBFA" opacity="0.7" />
+                  <text x="541" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Feature Extraction</text>
+                  <text x="541" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">Flatten Vector</text>
+                </g>
+
+                <path d="M610 74 H636 M630 68 L637 74 L630 80" stroke="url(#cnnLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 5. Classification -->
+                <g>
+                  <rect x="644" y="28" width="118" height="92" rx="14" fill="rgba(220,235,250,0.06)" stroke="rgba(185,169,223,0.42)" stroke-width="1.2" />
+                  <g stroke="#B9A9DF" stroke-width="1.1" opacity="0.7">
+                    <line x1="674" y1="48" x2="732" y2="56" />
+                    <line x1="674" y1="48" x2="732" y2="74" />
+                    <line x1="674" y1="74" x2="732" y2="56" />
+                    <line x1="674" y1="74" x2="732" y2="74" />
+                    <line x1="674" y1="74" x2="732" y2="92" />
+                    <line x1="674" y1="100" x2="732" y2="74" />
+                    <line x1="674" y1="100" x2="732" y2="92" />
+                  </g>
+                  <circle cx="674" cy="48" r="6" fill="#DCEBFA" />
+                  <circle cx="674" cy="74" r="6" fill="#9BB8F0" />
+                  <circle cx="674" cy="100" r="6" fill="#DCEBFA" />
+                  <circle cx="732" cy="56" r="6" fill="#D6CCF5" />
+                  <circle cx="732" cy="74" r="6.5" fill="#FFFFFF" />
+                  <circle cx="732" cy="92" r="6" fill="#B9A9DF" />
+                  <text x="703" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Classification</text>
+                  <text x="703" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">Dense &amp; Softmax</text>
+                </g>
+
+                <path d="M768 74 H794 M788 68 L795 74 L788 80" stroke="url(#cnnLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+                <!-- 6. Prediction Output -->
+                <g>
+                  <rect x="802" y="28" width="104" height="92" rx="14" fill="url(#cnnLine)" />
+                  <text x="854" y="66" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" fill="#0B1020">75</text>
+                  <text x="854" y="86" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="700" fill="#0B1020" opacity="0.82">SPECIES</text>
+                  <text x="854" y="102" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="#0B1020" opacity="0.7">Output Class</text>
+                  <text x="854" y="144" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#F2F6FC">Prediction Output</text>
+                  <text x="854" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="10.5" fill="#7F8EA9">Species Label</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Fluid 6-Step Project Workflow -->
+          <h4 class="workflow-heading">
+            <i data-lucide="git-branch" aria-hidden="true" style="width:18px;height:18px;color:var(--lavender);"></i>
+            Project Workflow
+          </h4>
+          <div class="workflow-grid">
+            <div class="workflow-step">
+              <span class="step-number">01</span>
+              <h4>Dataset Collection</h4>
+              <p>Preparing and organizing butterfly image datasets.</p>
+            </div>
+            <div class="workflow-step">
+              <span class="step-number">02</span>
+              <h4>Data Preprocessing</h4>
+              <p>Preparing images for model training and evaluation.</p>
+            </div>
+            <div class="workflow-step">
+              <span class="step-number">03</span>
+              <h4>Model Development</h4>
+              <p>Building a CNN architecture for image classification.</p>
+            </div>
+            <div class="workflow-step">
+              <span class="step-number">04</span>
+              <h4>Model Training</h4>
+              <p>Training the model using the prepared dataset.</p>
+            </div>
+            <div class="workflow-step">
+              <span class="step-number">05</span>
+              <h4>Model Evaluation</h4>
+              <p>Evaluating model performance using appropriate classification metrics.</p>
+            </div>
+            <div class="workflow-step">
+              <span class="step-number">06</span>
+              <h4>Deployment</h4>
+              <p>Developing an interactive application using Streamlit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         4. SKILLS & TECHNOLOGIES
+         ============================================ -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="code-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+            Skills &amp; Technologies
+          </span>
+          <h2 class="section-title">Technical &amp; Analytical Toolkit</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, analytical methods, and collaboration skills built through academic projects and bootcamp training.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" style="transition-delay: 0.0s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="terminal" aria-hidden="true"></i>
+            </div>
+            <h3>Programming &amp; Data Processing</h3>
+            <div class="skill-list">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">NumPy</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="transition-delay: 0.08s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="brain-circuit" aria-hidden="true"></i>
+            </div>
+            <h3>Machine Learning &amp; Deep Learning</h3>
+            <div class="skill-list">
+              <span class="skill-chip">Scikit-learn</span>
+              <span class="skill-chip">TensorFlow / Keras</span>
+              <span class="skill-chip">Machine Learning</span>
+              <span class="skill-chip">Deep Learning</span>
+              <span class="skill-chip">CNN</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="transition-delay: 0.16s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="bar-chart-3" aria-hidden="true"></i>
+            </div>
+            <h3>Data Analytics &amp; Visualization</h3>
+            <div class="skill-list">
+              <span class="skill-chip">Data Cleaning</span>
+              <span class="skill-chip">Data Validation</span>
+              <span class="skill-chip">Exploratory Data Analysis (EDA)</span>
+              <span class="skill-chip">Quantitative Analysis</span>
+              <span class="skill-chip">Data Visualization</span>
+              <span class="skill-chip">Business Reporting</span>
+              <span class="skill-chip">Tableau (Basic)</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="transition-delay: 0.24s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="wrench" aria-hidden="true"></i>
+            </div>
+            <h3>Tools</h3>
+            <div class="skill-list">
+              <span class="skill-chip">RapidMiner</span>
+              <span class="skill-chip">Microsoft Office</span>
+              <span class="skill-chip">Google Sheets</span>
+              <span class="skill-chip">Git &amp; GitHub</span>
+              <span class="skill-chip">Streamlit</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="transition-delay: 0.32s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="lightbulb" aria-hidden="true"></i>
+            </div>
+            <h3>Soft Skills</h3>
+            <div class="skill-list">
+              <span class="skill-chip">Analytical Thinking</span>
+              <span class="skill-chip">Problem Solving</span>
+              <span class="skill-chip">Teamwork</span>
+              <span class="skill-chip">Research</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal" style="transition-delay: 0.4s;">
+            <div class="skill-icon-wrap">
+              <i data-lucide="globe" aria-hidden="true"></i>
+            </div>
+            <h3>Languages</h3>
+            <div class="skill-list">
+              <span class="skill-chip">Indonesian (Fluent)</span>
+              <span class="skill-chip">English (Basic)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         5. EDUCATION & PROFESSIONAL DEVELOPMENT
+         ============================================ -->
+    <section id="education" class="section-padding">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="graduation-cap" aria-hidden="true" style="width:14px;height:14px;"></i>
+            Education &amp; Development
+          </span>
+          <h2 class="section-title">Academic Foundation &amp; Training</h2>
+          <p class="section-subtitle">
+            Formal Information Systems education complemented by intensive hands-on training in Data Science and AI.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-org">Dibimbing.id</span>
+                <span class="timeline-period">June 2026 &ndash; Present</span>
+              </div>
+              <h3>Bootcamp Data Science and AI Machine Learning</h3>
+              <p class="timeline-label">Learning areas:</p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Python and SQL</span>
+                <span class="timeline-tag">Descriptive Statistics</span>
+                <span class="timeline-tag">Data Distribution</span>
+                <span class="timeline-tag">Hypothesis Testing Concepts</span>
+                <span class="timeline-tag">Data Cleaning and Data Manipulation</span>
+                <span class="timeline-tag">Exploratory Data Analysis</span>
+                <span class="timeline-tag">Data Visualization</span>
+                <span class="timeline-tag">Advanced SQL Queries and Data Analysis</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item reveal" style="transition-delay: 0.12s;">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-org">Universitas Hang Tuah Pekanbaru</span>
+                <span class="timeline-period">September 2022 &ndash; October 2026</span>
+              </div>
+              <h3>Bachelor of Information Systems</h3>
+              <p class="timeline-label">Relevant Coursework:</p>
+              <div class="timeline-tags">
+                <span class="timeline-tag">Business Intelligence Analyst</span>
+                <span class="timeline-tag">Business Process Analysis</span>
+                <span class="timeline-tag">Introduction to Business</span>
+                <span class="timeline-tag">Technopreneurship</span>
+              </div>
+
+              <div class="final-project-box">
+                <span class="timeline-label" style="margin-bottom:0;">
+                  Final Project
+                  <span class="accuracy-badge">
+                    <i data-lucide="target" aria-hidden="true" style="width:12px;height:12px;"></i>
+                    93% accuracy
+                  </span>
+                </span>
+                <p style="font-weight:600;color:#FFFFFF;margin-top:8px;">
+                  &ldquo;Penggunaan Algoritma K-Nearest Neighbor untuk Menganalisis Tingkat Keberhasilan Mahasiswa dalam Menempuh Mata Kuliah Fakultas Ilmu Komputer&rdquo;
+                </p>
+                <p>
+                  Developed a predictive model using K-Nearest Neighbor (KNN) with an accuracy of 93% under a comprehensive testing scenario.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         6. ACHIEVEMENTS & ACTIVITIES
+         ============================================ -->
+    <section id="achievements" class="section-padding">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">
+            <i data-lucide="award" aria-hidden="true" style="width:14px;height:14px;"></i>
+            Achievements &amp; Activities
+          </span>
+          <h2 class="section-title">Nationally Funded PKM Projects</h2>
+          <p class="section-subtitle">
+            Recognized for innovation, structured research, documentation, and collaborative execution under Kemdikbudristek.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card reveal">
+            <div class="achievement-top">
+              <span class="achievement-pill">
+                <i data-lucide="award" aria-hidden="true"></i>
+                National Funding Recipient &ndash; Kemdikbudristek
+              </span>
+              <span class="achievement-date">June &ndash; November 2023</span>
+            </div>
+            <h3>PKM-K &ndash; Student Creativity Program in Entrepreneurship</h3>
+            <p class="achievement-project">
+              Project: Bolu Motif Batik sebagai Inovasi Cemilan untuk Mengenalkan Batik Riau
+            </p>
+            <ul class="achievement-list">
+              <li>Developed an innovative product concept combining local culinary products and Riau batik culture.</li>
+              <li>Prepared funding proposals, target market analysis, and budget planning.</li>
+              <li>Managed project documentation, promotion, and reporting.</li>
+            </ul>
+          </article>
+
+          <article class="achievement-card reveal" style="transition-delay: 0.14s;">
+            <div class="achievement-top">
+              <span class="achievement-pill">
+                <i data-lucide="award" aria-hidden="true"></i>
+                National Funding Recipient &ndash; Kemdikbudristek
+              </span>
+              <span class="achievement-date">June &ndash; November 2023</span>
+            </div>
+            <h3>PKM-KC &ndash; Student Creativity Program in Innovative Creation</h3>
+            <p class="achievement-project">
+              Project: Smart Food Dehydrator Berbasis IoT untuk Menghasilkan Cemilan Sehat
+            </p>
+            <ul class="achievement-list">
+              <li>Developed a conceptual design for an IoT-based food dehydrator.</li>
+              <li>Conducted system requirements analysis.</li>
+              <li>Prepared technical documentation and prototype specifications.</li>
+              <li>Collaborated with the development team to achieve project objectives.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         7. CONTACT
+         ============================================ -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-glow-art" aria-hidden="true">
+            <img src="assets/butterfly-glow.jpg" alt="" />
+          </div>
+
+          <div class="section-header center" style="position:relative;z-index:2;margin-bottom:40px;">
+            <span class="section-eyebrow">
+              <i data-lucide="send" aria-hidden="true" style="width:14px;height:14px;"></i>
+              Contact
+            </span>
+            <h2 class="section-title">Let's Connect!</h2>
+            <p class="section-subtitle">
+              I'm open to opportunities, collaborations, and discussions related to Data Science, Data Analytics, and technology.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <a href="mailto:vita.tia2121@gmail.com" class="contact-card">
+              <span class="contact-icon">
+                <i data-lucide="mail" aria-hidden="true"></i>
+              </span>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value">vita.tia2121@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="https://wa.me/6287821641783" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-icon">
+                <i data-lucide="message-circle" aria-hidden="true"></i>
+              </span>
+              <div>
+                <div class="contact-label">WhatsApp</div>
+                <div class="contact-value">087821641783</div>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com/in/vita42a03" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-icon">
+                <i data-lucide="linkedin" aria-hidden="true"></i>
+              </span>
+              <div>
+                <div class="contact-label">LinkedIn</div>
+                <div class="contact-value">linkedin.com/in/vita42a03</div>
+              </div>
+            </a>
+
+            <div class="contact-card" role="group" aria-label="Location">
+              <span class="contact-icon">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+              </span>
+              <div>
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Pekanbaru, Riau, Indonesia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       8. FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Vita Rahmatiah Syakirah. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       9. BACK TO TOP BUTTON
+       ============================================ -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ============================================
+       JAVASCRIPT (Vanilla)
+       ============================================ -->
+  <script src="script.js" defer></script>
+</body>
+</html>
